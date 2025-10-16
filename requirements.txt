@@ -1,0 +1,11 @@
+# Core LiveKit Framework
+livekit-agents==1.2.6
+livekit==1.0.12
+
+# LiveKit Plugins
+livekit-plugins-openai
+livekit-plugins-silero
+livekit-plugins-speechify
+livekit-plugins-assemblyai
+livekit-plugins-noise-cancellation
+livekit-plugins-inworld

@@ -1,0 +1,77 @@
+{
+  "area": "AI",
+  "description": "Artificial Intelligence Interview Questions",
+  "questions": [
+    {
+      "id": "ai_1",
+      "text": "What is your understanding of artificial intelligence?",
+      "category": "fundamentals",
+      "follow_up_triggers": ["machine learning", "neural network", "algorithm"],
+      "difficulty": "basic"
+    },
+    {
+      "id": "ai_2",
+      "text": "Can you explain the difference between supervised and unsupervised learning?",
+      "category": "machine_learning",
+      "follow_up_triggers": ["training data", "labels", "clustering"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "ai_3",
+      "text": "What are neural networks and how do they work?",
+      "category": "deep_learning",
+      "follow_up_triggers": ["layers", "weights", "backpropagation", "activation"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "ai_4",
+      "text": "Have you worked with any deep learning frameworks? If so, which ones and what did you build?",
+      "category": "practical_experience",
+      "follow_up_triggers": ["tensorflow", "pytorch", "keras", "project"],
+      "difficulty": "practical"
+    },
+    {
+      "id": "ai_5",
+      "text": "What is overfitting and how can you prevent it?",
+      "category": "model_optimization",
+      "follow_up_triggers": ["regularization", "dropout", "validation", "cross-validation"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "ai_6",
+      "text": "Explain the concept of transfer learning and when you would use it.",
+      "category": "advanced_techniques",
+      "follow_up_triggers": ["pre-trained", "fine-tuning", "feature extraction"],
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ai_7",
+      "text": "What evaluation metrics would you use for a classification problem?",
+      "category": "evaluation",
+      "follow_up_triggers": ["accuracy", "precision", "recall", "f1", "confusion matrix"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "ai_8",
+      "text": "Can you describe a challenging AI project you worked on and how you approached it?",
+      "category": "practical_experience",
+      "follow_up_triggers": ["challenge", "solution", "result", "team"],
+      "difficulty": "practical"
+    },
+    {
+      "id": "ai_9",
+      "text": "What are transformers and why have they become so popular in NLP?",
+      "category": "nlp",
+      "follow_up_triggers": ["attention", "bert", "gpt", "self-attention"],
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ai_10",
+      "text": "How do you approach debugging a machine learning model that's performing poorly?",
+      "category": "troubleshooting",
+      "follow_up_triggers": ["bias", "variance", "data quality", "hyperparameters"],
+      "difficulty": "practical"
+    }
+  ]
+}
+

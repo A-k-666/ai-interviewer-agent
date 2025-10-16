@@ -1,0 +1,168 @@
+{
+  "items": [
+    {
+      "id": "item_8a420a83a082",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        "Hello! I'm your AI interviewer today. We'll start by selecting your area of interest, and then I'll ask you a series of questions to assess your knowledge and experience. Which area would you like to be interviewed on?"
+      ],
+      "interrupted": false
+    },
+    {
+      "id": "item_80541d230900",
+      "type": "message",
+      "role": "user",
+      "content": [
+        "i would like to be interviewed on ai"
+      ],
+      "interrupted": false,
+      "transcript_confidence": 0.0
+    },
+    {
+      "id": "item_17e0cbdadc7b/fnc_0",
+      "type": "function_call",
+      "call_id": "call_oN0QMJHDbdmD78f98LGiSHSn",
+      "arguments": "{\"area\":\"AI\"}",
+      "name": "set_interview_area"
+    },
+    {
+      "id": "item_3f0efca2794d",
+      "type": "function_call_output",
+      "name": "set_interview_area",
+      "call_id": "call_oN0QMJHDbdmD78f98LGiSHSn",
+      "output": "Great! We'll now start the interview on AI. Are you ready to begin?",
+      "is_error": false
+    },
+    {
+      "id": "item_0b47a153a865",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        "Great! Are you ready to begin the interview on AI?"
+      ],
+      "interrupted": false
+    },
+    {
+      "id": "item_ad26d434f43b",
+      "type": "message",
+      "role": "user",
+      "content": [
+        "yeah let's begin"
+      ],
+      "interrupted": false,
+      "transcript_confidence": 0.0
+    },
+    {
+      "id": "item_2961ec475c2a/fnc_0",
+      "type": "function_call",
+      "call_id": "call_24dpPbDWrHZ2jX3H7uD6GnNs",
+      "arguments": "{}",
+      "name": "process_user_confirmation"
+    },
+    {
+      "id": "item_2b8d3efb5aa1",
+      "type": "function_call_output",
+      "name": "process_user_confirmation",
+      "call_id": "call_24dpPbDWrHZ2jX3H7uD6GnNs",
+      "output": "Response unclear. Please ask again in a different way.",
+      "is_error": false
+    },
+    {
+      "id": "item_19fab88d8c7f",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        "Thanks for that! Just to confirm, shall we start with the first question on AI?"
+      ],
+      "interrupted": false
+    },
+    {
+      "id": "item_4bf7222a9fd3",
+      "type": "message",
+      "role": "user",
+      "content": [
+        "yeah let's start"
+      ],
+      "interrupted": false,
+      "transcript_confidence": 0.0
+    },
+    {
+      "id": "item_3d7db4dc6777/fnc_0",
+      "type": "function_call",
+      "call_id": "call_objIiMfuRCSoZQJakKoKrobx",
+      "arguments": "{}",
+      "name": "process_user_confirmation"
+    },
+    {
+      "id": "item_74646cb04aef",
+      "type": "function_call_output",
+      "name": "process_user_confirmation",
+      "call_id": "call_objIiMfuRCSoZQJakKoKrobx",
+      "output": "Response unclear. Please ask again in a different way.",
+      "is_error": false
+    },
+    {
+      "id": "item_5dd8e4f25508",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        "No problem! I'll take that as a yes and start with the first question. Here's the question: \n\nCan you explain the"
+      ],
+      "interrupted": true
+    },
+    {
+      "id": "item_a693829efa8c",
+      "type": "message",
+      "role": "user",
+      "content": [
+        "getting"
+      ],
+      "interrupted": false,
+      "transcript_confidence": 0.0
+    },
+    {
+      "id": "item_3d45df87e22c/fnc_0",
+      "type": "function_call",
+      "call_id": "call_lDojnSf8v23M7YP3uqWNJhq3",
+      "arguments": "{}",
+      "name": "get_next_question"
+    },
+    {
+      "id": "item_dd063c773d8e",
+      "type": "function_call_output",
+      "name": "get_next_question",
+      "call_id": "call_lDojnSf8v23M7YP3uqWNJhq3",
+      "output": "What is your understanding of artificial intelligence?",
+      "is_error": false
+    },
+    {
+      "id": "item_7908e772fcea",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        "What is your understanding of artificial intelligence?"
+      ],
+      "interrupted": false
+    },
+    {
+      "id": "item_895b144cdcc3",
+      "type": "message",
+      "role": "user",
+      "content": [
+        "can you explain me the first question"
+      ],
+      "interrupted": false,
+      "transcript_confidence": 0.0
+    },
+    {
+      "id": "item_1b0b732c32d4",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        "Certainly! The first question is: What do you understand by the term artificial intelligence? In other words, how would you describe what artificial intelligence means? You can talk about what it encompasses, its goals, or any key aspects you find important. Whenever you're ready, please share your thoughts."
+      ],
+      "interrupted": false
+    }
+  ]
+}
